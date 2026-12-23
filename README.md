@@ -25,7 +25,7 @@
 
 ## 📐 데이터베이스 구조 (ERD · 10개 테이블)
 
-![SafePet ERD](./docs/erd.png)
+![SafePet ERD](images/a.jpg)
 
 - **회원 / 반려동물 / 배송지:** `members`, `pets`, `addresses`
 - **상품 / 카테고리 / 리뷰:** `categories`, `products`, `reviews`
@@ -33,9 +33,9 @@
 
 ## ✨ 주요 화면 및 기능 (담당 영역 중심)
 
-| 메인 화면 | 상품 탐색 · 필터 |
+| 메인 · 상품 화면 | 장바구니 · 알레르기 경고 |
 | :---: | :---: |
-| ![메인 화면](./docs/main.png) | ![상품 목록 및 필터](./docs/products-filter.png) |
+| ![메인 화면](images/a.jpg) | ![알레르기 경고](images/a.jpg) |
 
 | 장바구니 · 알레르기 경고 | 찜하기(위시리스트) |
 | :---: | :---: |
