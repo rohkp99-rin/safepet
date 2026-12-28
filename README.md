@@ -1,12 +1,19 @@
+<!-- 헤더 배너 -->
 <div align="center">
-  <h1>Safe Pet</h1>
-  <p><b>반려동물 알레르기 정보를 반영해 안전한 사료·간식을 구매하는 B2C 쇼핑몰입니다.</b></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:2563EB&height=180&section=header&text=Safe%20Pet&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%20%EC%A0%95%EB%B3%B4%EB%A5%BC%20%EB%B0%98%EC%98%81%ED%95%9C%20%EC%95%88%EC%A0%84%20%EC%82%AC%EB%A3%8C%C2%B7%EA%B0%84%EC%8B%9D%20%EC%87%BC%ED%95%91%EB%AA%B0&descAlignY=70&descSize=16" width="100%" />
+
   <p>
-    <img src="https://img.shields.io/badge/Java-6DB33F?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-    <img src="https://img.shields.io/badge/Spring%20Boot-4.1.2-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-    <img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="JPA" />
-    <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white" alt="Thymeleaf" />
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+    <img src="https://img.shields.io/badge/Java-6DB33F?style=for-the-badge&logo=openjdk&logoColor=white" />
+    <img src="https://img.shields.io/badge/Spring%20Boot-4.1.2-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+    <img src="https://img.shields.io/badge/Spring%20Data%20JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
+    <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white" />
+    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  </p>
+
+  <p>
+    <b>반려동물 알레르기 정보를 반영해 안전한 사료·간식을 구매하는 B2C 쇼핑몰입니다.</b><br/>
+    장바구니 · 찜하기 토글 · 반려동물 알레르기 경고 · 주문/취소 · 리뷰 · 관리자 기능
   </p>
 </div>
 
