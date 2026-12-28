@@ -58,7 +58,7 @@
 
 | 장바구니 담기 시 알레르기 경고 | 찜하기 리스트 |
 | :---: | :---: |
-| <img src="images/screenshot_2026-12-28_3.png" alt="장바구니 담기 시 알레르기 경고" width="100%" /> | <img src="images/screenshot_2026-12-28_3.png" alt="찜하기 리스트" width="100%" /> |
+| <img src="images/screenshot_2026-12-28_2.png" alt="장바구니 담기 시 알레르기 경고" width="100%" /> | <img src="images/screenshot_2026-12-28_3.png" alt="찜하기 리스트" width="100%" /> |
 
 ---
 
