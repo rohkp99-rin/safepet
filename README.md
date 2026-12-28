@@ -54,11 +54,11 @@
 
 | 장바구니 및 마우스오버 알레르기 표시 | 상품 상세 페이지 |
 | :---: | :---: |
-| <img src="images/a.jpg" alt="장바구니 및 마우스오버 알레르기 표시" width="100%" /> | <img src="images/a.jpg" alt="상품 상세 페이지" width="100%" /> |
+| <img src="images/screenshot_2026-12-28_4.png" alt="장바구니 및 마우스오버 알레르기 표시" width="100%" /> | <img src="images/screenshot_2026-12-28_1.png" alt="상품 상세 페이지" width="100%" /> |
 
 | 장바구니 담기 시 알레르기 경고 | 찜하기 리스트 |
 | :---: | :---: |
-| <img src="images/a.jpg" alt="장바구니 담기 시 알레르기 경고" width="100%" /> | <img src="images/a.jpg" alt="찜하기 리스트" width="100%" /> |
+| <img src="images/screenshot_2026-12-28_3.png" alt="장바구니 담기 시 알레르기 경고" width="100%" /> | <img src="images/screenshot_2026-12-28_3.png" alt="찜하기 리스트" width="100%" /> |
 
 ---
 
