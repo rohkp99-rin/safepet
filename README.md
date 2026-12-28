@@ -96,11 +96,23 @@ flowchart LR
 
 ## 🚀 실행 방법
 
+### IntelliJ IDEA로 실행
+1. 저장소를 클론한 뒤 **IntelliJ IDEA**에서 `build.gradle`(또는 프로젝트 루트)을 선택해 엽니다.
+2. **Gradle** 의존성 동기화 및 프로젝트 JDK(Java) 설정을 확인합니다.
+3. MySQL 서버를 실행하고 프로젝트에 맞는 데이터베이스를 생성합니다.
+4. `src/main/resources/application.properties` 또는 `application.yml`에서 DB 접속 정보(URL, 사용자명, 비밀번호) 및 환경변수를 맞춥니다.
+5. 메인 애플리케이션 클래스(`*Application.java`)의 Run 버튼을 누르거나 Gradle `bootRun` 태스크로 실행합니다.
+
+### 터미널 실행
 ```bash
 git clone https://github.com/rohkp99-rin/safepet.git
 cd safepet
 
-# DB 설정(application.properties / application.yml) 확인 후 Gradle 실행
+# 1. MySQL DB 생성 (프로젝트 설정에 맞춘 DB명 사용)
+mysql -u root -p -e "CREATE DATABASE IF NOT EXISTS safepet CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
+
+# 2. src/main/resources/application.properties 또는 application.yml DB 설정 확인
+
+# 3. 실행 (Windows는 gradlew.bat bootRun)
 ./gradlew bootRun
 ```
-~~~~
